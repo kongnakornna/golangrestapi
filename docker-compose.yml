@@ -10,10 +10,10 @@ services:
       - db
       - mongo
     environment:
-      POSTGRES_DB: go_app_dev
+      POSTGRES_DB: goapidb
       POSTGRES_HOST: dockerPostgres
-      POSTGRES_USER: docker
-      POSTGRES_PASSWORD: password
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
       POSTGRES_PORT: 5435
       JWT_SECRET_KEY: ObL89O3nOSSEj6tbdHako0cXtPErzBUfq8l8o/3KD9g=INSECURE
       API_SECRET_KEY: cJGZ8L1sDcPezjOy1zacPJZxzZxrPObm2Ggs1U0V+fE=INSECURE
@@ -28,15 +28,15 @@ services:
     ports:
       - "5435:5435"
     environment:
-      - POSTGRES_DB=go_app_dev
-      - POSTGRES_USER=docker
-      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=goapidb
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
     command: -p 5435
 
   redis:
     image: "redis:alpine"
     ports:
-      - "6379:6379"
+      - "637:6379"
     container_name: dockerRedis
 
   mongo:

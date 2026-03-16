@@ -1,7 +1,5 @@
-# golang-rest-api-template
-
-[![license](https://img.shields.io/badge/license-MIT-green)](https://raw.githubusercontent.com/araujo88/golang-rest-api-template/main/LICENSE)
-[![build](https://github.com/araujo88/golang-rest-api-template//actions/workflows/go.yml/badge.svg?branch=main)](https://github.com/araujo88/golang-rest-api-template/actions/workflows/go.yml)
+# golang-rest-api
+ 
 
 ## Overview
 
@@ -81,16 +79,39 @@ golang-rest-api-template/
 
 ### Installation
 
-1. Clone the repository
+1. Go
+
 
 ```bash
-git clone https://github.com/araujo88/golang-rest-api-template
+Setup 
+
+    go version
+    go mod tidy
+    go mod download
+    go mod vendor 
+    go install github.com/swaggo/swag/cmd/swag@latest
+
+docker-compose up -d
+
+
+$env:POSTGRES_HOST="localhost"
+$env:POSTGRES_DB="your_db"
+$env:POSTGRES_USER="your_user"
+$env:POSTGRES_PASSWORD="your_password"
+$env:POSTGRES_PORT="5432"
+$env:JWT_SECRET="your_secret_key"
+$env:API_SECRET_KEY="your_api_key"
+# ตัวแปรอื่น ๆ ตามต้องการ
+
+
 ```
+
+
 
 2. Navigate to the directory
 
 ```bash
-cd golang-rest-api-template
+cd golang-rest-api
 ```
 
 3. Build and run the Docker containers

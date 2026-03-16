@@ -1,4 +1,4 @@
-module golang-rest-api-template
+module golang-rest-api
 
 go 1.24.0
 

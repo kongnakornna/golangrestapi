@@ -45,3 +45,4 @@ clean:
 	docker rm dockerRedis
 	docker image rm golang-rest-api-template-backend
 	rm -rf .dbdata
+a
